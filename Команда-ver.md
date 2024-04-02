@@ -23,6 +23,6 @@ ver
 
 Ако искате да получите номера на версията на операционната система чрез PowerShell 7.x.x, въведете:
 
-| PowerShell |bash
+| PowerShell |
 | --- |
 | $PSVersionTable.OS |

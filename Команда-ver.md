@@ -26,3 +26,5 @@ ver
 | PowerShell |
 | --- |
 | $PSVersionTable.OS |
+
+Източник: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ver

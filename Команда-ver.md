@@ -17,12 +17,12 @@ ver
 Ако искате да получите номера на версията на операционната система чрез Windows PowerShell, въведете:
 
 
-| PowerShell |
+| PowerShell | bash
 |--|
 | $PSVersionTable.BuildVersion |
 
 Ако искате да получите номера на версията на операционната система чрез PowerShell 7.x.x, въведете:
 
-| PowerShell |
+| PowerShell | bash
 | --- |
 | $PSVersionTable.OS |

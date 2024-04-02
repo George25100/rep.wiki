@@ -13,33 +13,27 @@ whoami /all [/fo <Format>] [/nh]
 
 | Параметър | Описание |
 -- | --
-/upn | Displays the user name in user principal name (UPN) format.
-/fqdn | Displays the user name in fully qualified domain name (FQDN) format.
-/logonid | Displays the logon ID of the current user.
-/user | Displays the current domain and user name and the security identifier (SID).
-/groups | Displays the user groups to which the current user belongs.
-/priv | Displays the security privileges of the current user.
-/fo <Format> | Specifies the output format. Valid values include:table Displays output in a table. This is the default value.list Displays output in a list.csv Displays output in comma-separated value (CSV) format.
-/all | Displays all information in the current access token, including the current user name, security identifiers (SID), privileges, and groups that the current user belongs to.
-/nh | Specifies that the column header should not be displayed in the output. This is valid only for table and CSV formats.
-/? | Displays help at the command prompt.
-
-<!--EndFragment-->
-</body>
-</html>
+/upn | Показва потребителското име във формат на потребителско основно име (UPN).
+/fqdn | Показва потребителското име във формат на пълно име на домейн (FQDN).
+/logonid | Показва ID за влизане на текущия потребител.
+/user | Показва текущия домейн и потребителско име и идентификатора за сигурност (SID).
+/groups | Показва потребителските групи, към които принадлежи текущият потребител.
+/priv | Показва привилегиите за сигурност на текущия потребител.
+/fo <Формат> | Указва изходния формат. Валидните стойности включват:table Показва резултата в таблица. Това е стойността по подразбиране. list Показва изход в list.csv Показва изход във формат на стойност, разделена със запетая (CSV).
+/all | Показва цялата информация в текущия маркер за достъп, включително текущото потребителско име, идентификатори за сигурност (SID), привилегии и групи, към които принадлежи текущият потребител.
+/nh | Указва, че заглавката на колоната не трябва да се показва в изхода. Това е валидно само за таблични и CSV формати.
+/? | Показва помощ в командния ред.
 
 
-Ако искате да получите номера на версията на операционната система чрез Windows PowerShell, въведете:
+# Примери
+За да покажете домейна и потребителското име на лицето, което в момента е влязло в този компютър, въведете:
+```bash
+whoami
+```
 
+За да покажете цялата информация в текущия маркер за достъп, въведете:
+```bash
+whoami /all
+```
 
-| PowerShell |
-|--|
-| $PSVersionTable.BuildVersion |
-
-Ако искате да получите номера на версията на операционната система чрез PowerShell 7.x.x, въведете:
-
-| PowerShell |
-| --- |
-| $PSVersionTable.OS |
-
-Източник: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ver
+Източник: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/whoami

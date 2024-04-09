@@ -8,7 +8,6 @@ nslookup [exit | finger | help | ls | lserver | root | server | set | view] [opt
 
 ### Параметри
 
-```markdown
 | Параметър | Описание |                                                                                                                                   |---|---|
 | nslookup exit  | Излиза от инструмента за команден ред nslookup.   |                                                                                                                
 | nslookup finger | Свързва се с finger сървъра на текущия компютър.    |                                                                                                               

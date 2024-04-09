@@ -3,6 +3,8 @@
 ### Синтаксис
 ```bash
 chown [ -f ] [ -h ] [ -R ] Owner [ :Group ] { File ... | Directory ... }
+```
+```bash
 chown -R [ -f ] [ -H | -L | -P ] Owner [ :Group ] { File ... | Directory ... }
 ```
 

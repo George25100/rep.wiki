@@ -35,3 +35,5 @@ nslookup [exit | finger | help | ls | lserver | root | server | set | view] [opt
 | nslookup set type | Променя типа запис на ресурс за заявката. |
 | nslookup set vc | Указва да се използва или не виртуална верига при изпращане на заявки към сървъра. |
 | Изглед nslookup | Сортира и изброява изхода от предишната подкоманда или команди ls. |
+
+Източник: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup

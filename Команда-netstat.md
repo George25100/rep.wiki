@@ -19,7 +19,8 @@ netstat [-a] [-b] [-e] [-n] [-o] [-p <Protocol>] [-r] [-s] [<interval>]
 -p (protocol) | Показва връзки за протокола, зададен от Protocol. В този случай протоколът може да бъде tcp, udp, tcpv6 или udpv6. Ако този параметър се използва с -s за показване на статистика по протокол, протоколът може да бъде tcp, udp, icmp, ip, tcpv6, udpv6, icmpv6 или ipv6.
 
 # Примери
-To display both the Ethernet statistics and the statistics for all protocols, type:
+
+За да покажете както Ethernet статистиката, така и статистиката за всички протоколи, въведете:
 ```bash
 netstat -e -s
 ```

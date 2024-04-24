@@ -36,4 +36,16 @@ nslookup [exit | finger | help | ls | lserver | root | server | set | view] [opt
 | nslookup set vc | Указва да се използва или не виртуална верига при изпращане на заявки към сървъра. |
 | Изглед nslookup | Сортира и изброява изхода от предишната подкоманда или команди ls. |
 
+### Примери
+
+Следващият пример търси IP адресите за името на домейна mydomain.com на DNS сървъра за имена на 1.1.1.1:
+| Windows Command Prompt |
+| --- |
+| nslookup mydomain.com 1.1.1.1 |
+
+Следният пример търси името на домейна за IP адрес 4.4.4.4 на DNS сървъра за имена по подразбиране:
+| Windows Command Prompt |
+| --- |
+| nslookup 4.4.4.4 |
+
 Източник: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/nslookup
